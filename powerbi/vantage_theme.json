@@ -1,0 +1,25 @@
+{
+  "name": "Vantage Gold",
+  "dataColors": ["#D4AF37", "#E8E2D0", "#8C6D1F", "#6E6E78", "#B8962E", "#A8A396", "#5A4A1E", "#3A3A42"],
+  "background": "#26262C",
+  "foreground": "#D9D6CC",
+  "tableAccent": "#D4AF37",
+  "good": "#D4AF37",
+  "neutral": "#8C6D1F",
+  "bad": "#E4572E",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#D4AF37" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#D9D6CC" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 32, "color": "#FFFFFF" }
+  },
+  "visualStyles": {
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#121214" } }, "transparency": 0 }] } },
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#26262C" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#5A4A1E" } }, "radius": 16 }],
+        "dropShadow": [{ "show": true }]
+      }
+    }
+  }
+}
