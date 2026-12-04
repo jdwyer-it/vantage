@@ -20,7 +20,7 @@ Young customers are worth decades of business to a bank, but they switch easily 
 2. **Model** – `train_model.py` trains a logistic regression on 9 behaviour signals and scores every customer.
 3. **Explain** – each score is broken into its top reasons, matched to a retention offer.
 4. **SQL** – `build_database.py` loads everything into a SQLite database and runs the business questions in `sql/queries.sql` (money at risk by reason, offer plan, call list and more).
-5. **Dashboard** – a 3-page **Power BI** report (overview, call list, customer profile). Build steps are in `POWERBI_GUIDE.md`.
+5. **Dashboard** – a 2-page **Power BI** report (overview, and call list). Build steps are in `POWERBI_GUIDE.md`.
    A quick Python version is also included: `app.py` (Streamlit).
 
 ### Warning signs Vantage watches
